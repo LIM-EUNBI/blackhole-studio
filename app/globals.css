@@ -9,14 +9,16 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Circular presentation only; the original logo asset remains unchanged. */
-.brand-logo{width:54px;height:54px;object-fit:cover;border-radius:50%}
-.logo-link{background:transparent;border-radius:50%}
-.footer-top .brand-logo{width:64px;height:64px;background:transparent}
+.brand-logo-frame{position:relative;display:block;width:54px;height:54px;overflow:hidden;border-radius:50%;background:var(--mint)}
+.brand-logo-frame .brand-logo{display:block;width:100%;height:100%;object-fit:cover;border-radius:0;transform:scale(1.55)}
+.logo-link{display:block;background:transparent;border-radius:50%}
+.footer-top .brand-logo-frame{width:160px;height:72px;border-radius:0}
+.footer-top .brand-logo{position:absolute;top:50%;left:50%;width:160px;height:160px;object-fit:contain;background:transparent;transform:translate(-50%,-50%) scale(1.15)}
 .project-coming-soon{position:relative;color:var(--muted);font-size:.75rem;letter-spacing:.14em;padding-bottom:.4rem}
 .detail-description>p{white-space:pre-line}
 .detail-body h2{white-space:pre-line}
 
 @media(max-width:700px){
-  .brand-logo{width:44px;height:44px}
+  .brand-logo-frame{width:44px;height:44px}
   .text-link,.project-coming-soon{grid-column:2}
 }
